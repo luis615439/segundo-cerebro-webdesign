@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-08",
+  "lastUpdated": "2026-12-09",
   "nodes": [
     {
       "id": "c_escala_modular",
@@ -91,6 +91,150 @@
       "coreMechanism": "Desactiva la duda sobre el riesgo financiero o de tiempo en el instante exacto en que la interfaz solicita un compromiso del usuario.",
       "sources": [],
       "tags": ["cro", "sesgos", "confianza", "conversion"]
+    },
+    {
+      "id": "c_presupuesto_inp",
+      "name": "Presupuesto de Latencia en Respuesta Interactiva (INP)",
+      "domain": "microinteracciones",
+      "summary": "El retraso perceptible entre una acción táctil o clic y la respuesta visual rompe la sensación de control y provoca clics repetidos o abandono. Se resuelve garantizando un Interaction to Next Paint (INP < 200 ms) al pulsar botones, desplegar menús o abrir el asistente de IA mediante transiciones CSS ligeras sin bloquear el hilo principal.",
+      "coreMechanism": "Presupuesto estricto de respuesta interactiva (< 200 ms) ejecutado sobre propiedades CSS compuestas en GPU sin bloqueo del hilo principal. Límite ético: no simular estados completados en la interfaz antes de validar la respuesta real del servidor o del script.",
+      "sources": [
+        {
+          "title": "02_Estandares_Industria_UX_Conversion_y_Web_Vitals",
+          "author": "Estándares de Industria UX & Web Vitals",
+          "notebookOrigin": "02_Estandares_Industria_UX_Conversion_y_Web_Vitals",
+          "relevanceScore": 5
+        }
+      ],
+      "tags": ["motion", "inp", "web_vitals", "latencia", "css"]
+    },
+    {
+      "id": "c_exclusion_3d_pymes",
+      "name": "Exclusión de Renderizado 3D Pesado en Pymes",
+      "domain": "microinteracciones",
+      "summary": "Las librerías gráficas complejas (WebGL/Three.js) introducen fragilidad técnica y penalizan el rendimiento en dispositivos móviles de gama media. Se prohíbe WebGL o Three.js pesado en sitios comerciales de pymes, usando únicamente microinteracciones limpias con CSS y Tailwind sobre Next.js manteniendo la carga móvil por debajo de 2 s.",
+      "coreMechanism": "Contención de complejidad gráfica en el bundle cliente para preservar FPS estables y tiempos de carga móviles < 2 s. Límite ético: no incorporar animaciones decorativas continuas si degradan el puntaje de rendimiento móvil por debajo de 85 en Lighthouse.",
+      "sources": [
+        {
+          "title": "01_Vision_Sitios_Premium_y_Asistentes_IA_Ajustada",
+          "author": "Visión Sitios Premium y Asistentes IA",
+          "notebookOrigin": "01_Vision_Sitios_Premium_y_Asistentes_IA_Ajustada",
+          "relevanceScore": 5
+        }
+      ],
+      "tags": ["motion", "rendimiento", "nextjs", "tailwind", "movil"]
+    },
+    {
+      "id": "c_umbral_lcp_trafico_pagado",
+      "name": "Umbral de Renderizado Principal (LCP) para Tráfico Pagado",
+      "domain": "ingenieria_frontend",
+      "summary": "Los visitantes provenientes de campañas pagadas abandonan de inmediato si el contenido principal tarda en aparecer, disparando el rebote. Exige cumplir LCP < 2.5 s como estándar de industria y fijar < 2 s como meta operativa estricta en móvil priorizando la carga del titular e imagen del hero.",
+      "coreMechanism": "Priorización crítica de los recursos del primer pliegue (preload, fetchPriority='high' y CSS crítico inline) para pintar el hero en < 2 s en móvil. Límite ético: nunca aplicar carga diferida (loading='lazy') al elemento principal del primer pliegue (above the fold), ya que retrasa el LCP.",
+      "sources": [
+        {
+          "title": "02_Estandares_Industria_UX_Conversion_y_Web_Vitals",
+          "author": "Estándares de Industria UX & Web Vitals",
+          "notebookOrigin": "02_Estandares_Industria_UX_Conversion_y_Web_Vitals",
+          "relevanceScore": 5
+        }
+      ],
+      "tags": ["frontend", "lcp", "web_vitals", "rendimiento", "hero"]
+    },
+    {
+      "id": "c_auditoria_lighthouse_movil",
+      "name": "Auditoría Mínima de Rendimiento Móvil en Lighthouse",
+      "domain": "ingenieria_frontend",
+      "summary": "La calidad técnica del bundle frontend condiciona directamente la retención de visitantes y la viabilidad comercial del proyecto. Se exige como criterio obligatorio de entrega un puntaje > 85 en Lighthouse móvil junto con verificación responsive en móvil, tablet y escritorio antes de pasar a producción.",
+      "coreMechanism": "Puerta de calidad técnica automatizada bajo emulación móvil (CPU y red limitadas) antes de cada despliegue. Límite ético: no aprobar despliegues evaluados únicamente en escritorio o red local de fibra; auditar siempre bajo perfil móvil.",
+      "sources": [
+        {
+          "title": "01_Vision_Sitios_Premium_y_Asistentes_IA_Ajustada",
+          "author": "Visión Sitios Premium y Asistentes IA",
+          "notebookOrigin": "01_Vision_Sitios_Premium_y_Asistentes_IA_Ajustada",
+          "relevanceScore": 5
+        }
+      ],
+      "tags": ["frontend", "lighthouse", "qa", "responsive", "movil"]
+    },
+    {
+      "id": "c_compresion_cdn_mobile_first",
+      "name": "Compresión de Activos, CDN y Prioridad Mobile-First",
+      "domain": "ingenieria_frontend",
+      "summary": "Con más del 60% del tráfico web originado en smartphones, los activos sin comprimir y servidores sin distribución global destruyen la conversión. Requiere servir imágenes en formatos modernos comprimidos (WebP/AVIF), minificar scripts, distribuir mediante CDN y maquetar bajo enfoque mobile-first.",
+      "coreMechanism": "Reducción del peso transferido en red mediante codificación WebP/AVIF, caché perimetral en CDN y hojas de estilo mobile-first. Límite ético: no sobrecomprimir fotografías de producto o prueba visual al punto de generar artefactos visibles que deterioren la percepción de marca.",
+      "sources": [
+        {
+          "title": "Ecommerce y CRO - BTODigital",
+          "author": "BTODigital",
+          "notebookOrigin": "Ecommerce y CRO - BTODigital",
+          "relevanceScore": 5
+        }
+      ],
+      "tags": ["frontend", "cdn", "imagenes", "mobile_first", "velocidad"]
+    },
+    {
+      "id": "c_estabilidad_visual_cls",
+      "name": "Estabilidad Visual Estricta (CLS < 0.1)",
+      "domain": "diseno_visual_ui",
+      "summary": "Los desplazamientos inesperados de botones o bloques de texto mientras cargan imágenes o fuentes provocan clics erróneos y desconfianza. Se mantiene el Cumulative Layout Shift en CLS < 0.1 reservando dimensiones explícitas (width/height o aspect-ratio) para imágenes, iframes y widgets dinámicos.",
+      "coreMechanism": "Reserva geométrica previa del espacio en el flujo del documento para estabilizar el layout durante la carga progresiva de activos. Límite ético: no inyectar banners superiores, avisos de cookies ni widgets de chat sobre el flujo del documento sin espacio reservado previo.",
+      "sources": [
+        {
+          "title": "02_Estandares_Industria_UX_Conversion_y_Web_Vitals",
+          "author": "Estándares de Industria UX & Web Vitals",
+          "notebookOrigin": "02_Estandares_Industria_UX_Conversion_y_Web_Vitals",
+          "relevanceScore": 5
+        }
+      ],
+      "tags": ["ui", "cls", "layout", "web_vitals", "estabilidad"]
+    },
+    {
+      "id": "c_bloqueo_intersticiales_progresion",
+      "name": "Bloqueo de Intersticiales Intrusivos y Progresión Visual",
+      "domain": "diseno_visual_ui",
+      "summary": "Las ventanas emergentes en pantallas pequeñas bloquean la lectura y generan frustración inmediata, mientras que los indicadores de avance reducen la ansiedad en formularios. Se eliminan pop-ups intrusivos en vistas móviles y se incorporan barras o pasos visibles de progreso en flujos de captura de más de dos etapas.",
+      "coreMechanism": "Preservación del foco visual sin interrupciones modales en pantallas pequeñas combinada con retroalimentación clara de avance en flujos multipaso. Límite ético: no utilizar modales de salida agresivos ni contadores regresivos falsos que interrumpan la navegación natural en móvil.",
+      "sources": [
+        {
+          "title": "Ecommerce y CRO - BTODigital",
+          "author": "BTODigital",
+          "notebookOrigin": "Ecommerce y CRO - BTODigital",
+          "relevanceScore": 5
+        }
+      ],
+      "tags": ["ui", "movil", "formularios", "progreso", "ux"]
+    },
+    {
+      "id": "c_estructura_7_bloques_atf",
+      "name": "Estructura Persuasiva en 7 Bloques y Prioridad Above the Fold",
+      "domain": "arquitectura_informacion",
+      "summary": "El visitante escanea la página buscando qué resuelve la oferta y por qué confiar antes de decidir invertir tiempo en hacer scroll. Estructura la página en 7 bloques secuenciales: 1) Hero (PUV, prueba social y CTA sobre el primer pliegue), 2) Problematización, 3) Mecanismo Único, 4) Prueba Social contextual, 5) Oferta y reducción de riesgo, 6) FAQ de objeciones, y 7) Asistente IA con handoff.",
+      "coreMechanism": "Secuenciación progresiva de claridad, evidencia y reducción de riesgo anclada desde el primer pliegue. Límite ético: no aislar la prueba social al final de la página ni desplazar el CTA primario fuera del primer pliegue por exceso de texto introductorio.",
+      "sources": [
+        {
+          "title": "01_Vision_Sitios_Premium_y_Asistentes_IA_Ajustada",
+          "author": "Visión Sitios Premium y Asistentes IA",
+          "notebookOrigin": "01_Vision_Sitios_Premium_y_Asistentes_IA_Ajustada",
+          "relevanceScore": 5
+        }
+      ],
+      "tags": ["ia", "arquitectura", "hero", "landing", "conversion"]
+    },
+    {
+      "id": "c_eliminacion_fluff_5_segundos",
+      "name": "Eliminación de Marketing Fluff y Prueba de los 5 Segundos",
+      "domain": "arquitectura_informacion",
+      "summary": "Los usuarios rechazan el texto publicitario vacío y los eslóganes abstractos que elevan la carga cognitiva al impedir entender la propuesta de valor. Se redactan titulares orientados al beneficio concreto y se valida cada landing mediante una Prueba de los 5 Segundos verificando que un usuario comprende qué se ofrece en ≤ 5 s.",
+      "coreMechanism": "Compresión semántica del mensaje principal para maximizar la comprensión inmediata en el primer escaneo. Límite ético: no simplificar en exceso omitiendo condiciones críticas del servicio cuando se trata de ofertas B2B o procedimientos médicos/estéticos de alto ticket.",
+      "sources": [
+        {
+          "title": "02_Estandares_Industria_UX_Conversion_y_Web_Vitals",
+          "author": "Estándares de Industria UX & Web Vitals",
+          "notebookOrigin": "02_Estandares_Industria_UX_Conversion_y_Web_Vitals",
+          "relevanceScore": 5
+        }
+      ],
+      "tags": ["ia", "copywriting", "claridad", "prueba_5s", "cognicion"]
     }
   ],
   "edges": [
@@ -157,6 +301,102 @@
       "relation": "advertencia_etica",
       "description": "Subordinar la legibilidad a una estética minimalista de bajo contraste o texto excesivamente fino degrada la conversión en dispositivos móviles bajo luz solar directa.",
       "operationalApplication": "Verifica que el color de texto del botón contra su fondo supere una relación de contraste mínima de 4.5:1 y define un anillo de foco visible y nítido ('focus-visible:ring-2') para usuarios que navegan por teclado."
+    },
+    {
+      "id": "edge_lcp_a_prueba_5_segundos",
+      "sourceConceptId": "c_umbral_lcp_trafico_pagado",
+      "targetConceptId": "c_eliminacion_fluff_5_segundos",
+      "relation": "fundamento_psicologico",
+      "description": "La ventana cognitiva de 5 segundos comienza en cuanto el usuario pulsa el anuncio; si el LCP consume más de 2 segundos en móvil, consume casi la mitad del tiempo disponible para comprender la propuesta de valor antes del rebote.",
+      "operationalApplication": "Prioriza el renderizado del H1 orientado a beneficio y la imagen del hero con carga inmediata (sin loading='lazy') para que el visitante lea la propuesta completa antes del segundo 2 y supere la Prueba de los 5 Segundos."
+    },
+    {
+      "id": "edge_cls_a_anclaje_cta",
+      "sourceConceptId": "c_estabilidad_visual_cls",
+      "targetConceptId": "c_anclaje_cta",
+      "relation": "advertencia_etica",
+      "description": "Cuando banners dinámicos o imágenes sin dimensiones empujan el CTA hacia abajo justo al intentar pulsar, se producen clics accidentales que destruyen la confianza y se perciben como patrones engañosos.",
+      "operationalApplication": "Define width/height o aspect-ratio explícitos en el hero y reserva altura fija para avisos de cookies o widgets de chat para garantizar CLS < 0.1 alrededor del CTA primario."
+    },
+    {
+      "id": "edge_inp_a_bloqueo_intersticiales",
+      "sourceConceptId": "c_presupuesto_inp",
+      "targetConceptId": "c_bloqueo_intersticiales_progresion",
+      "relation": "mecanica_operativa",
+      "description": "Los pop-ups pesados y scripts de modales intrusivos bloquean el hilo principal en smartphones y disparan el INP por encima de 200 ms justo cuando el usuario intenta interactuar con el formulario.",
+      "operationalApplication": "Elimina intersticiales de terceros en móvil y sustituye los flujos largos por pasos con barra de progreso ligera animada exclusivamente con transform/opacity en CSS para mantener INP < 200 ms."
+    },
+    {
+      "id": "edge_7_bloques_a_espaciado",
+      "sourceConceptId": "c_estructura_7_bloques_atf",
+      "targetConceptId": "c_espaciado_relativo",
+      "relation": "mecanica_operativa",
+      "description": "La secuencia persuasiva en 7 bloques solo se escanea con fluidez cuando cada sección mantiene ritmo vertical y agrupamiento espacial predecible bajo la retícula 4/8pt.",
+      "operationalApplication": "Aplica separación consistente de 64px–96px entre los 7 bloques principales y 16px–24px dentro de cada bloque para que el Hero mantenga PUV, prueba social y CTA visibles en el primer pliegue sin amontonamiento."
+    },
+    {
+      "id": "edge_exclusion_3d_a_lighthouse",
+      "sourceConceptId": "c_exclusion_3d_pymes",
+      "targetConceptId": "c_auditoria_lighthouse_movil",
+      "relation": "advertencia_etica",
+      "description": "Incluir escenas WebGL o Three.js en sitios comerciales de pymes infla el JavaScript inicial y desploma el puntaje de Lighthouse móvil por debajo del umbral comercial seguro de 85.",
+      "operationalApplication": "Reemplaza cualquier canvas 3D decorativo por microinteracciones CSS/Tailwind sobre Next.js y bloquea el pase a producción si la auditoría de Lighthouse en perfil móvil baja de 85."
+    },
+    {
+      "id": "edge_inp_a_estados_optimistas",
+      "sourceConceptId": "c_presupuesto_inp",
+      "targetConceptId": "c_estados_optimistas",
+      "relation": "advertencia_etica",
+      "description": "Responder en menos de 200 ms mejora la sensación de control, pero falsificar un estado de envío completado antes de recibir confirmación real del servidor engaña al usuario si la operación falla.",
+      "operationalApplication": "Proporciona feedback táctil e indicador de procesamiento inmediato (< 200 ms) al pulsar el botón, pero muestra el estado 'Confirmado' únicamente tras validar la respuesta real del backend o webhook."
+    },
+    {
+      "id": "edge_compresion_cdn_a_lcp",
+      "sourceConceptId": "c_compresion_cdn_mobile_first",
+      "targetConceptId": "c_umbral_lcp_trafico_pagado",
+      "relation": "amplificacion",
+      "description": "Servir activos WebP/AVIF desde nodos CDN cercanos bajo una base mobile-first reduce drásticamente el tiempo de descarga del recurso principal y facilita cumplir LCP < 2 s en redes celulares.",
+      "operationalApplication": "Convierte la imagen del hero a AVIF/WebP con tamaños responsivos (srcset), distribúyela vía CDN y minifica scripts de terceros para mantener el LCP móvil por debajo de 2 segundos sin artefactos visuales."
+    },
+    {
+      "id": "edge_7_bloques_a_prueba_social",
+      "sourceConceptId": "c_estructura_7_bloques_atf",
+      "targetConceptId": "c_prueba_social_contextual",
+      "relation": "amplificacion",
+      "description": "Integrar prueba social desde el Bloque 1 (Hero) y reforzarla en el Bloque 4 reduce la desconfianza temprana mucho más que relegar testimonios al pie de página.",
+      "operationalApplication": "Coloca un indicador breve de validación (calificación, casos reales o clientes atendidos) inmediatamente junto al CTA del Hero y reserva el Bloque 4 para testimonios específicos ligados al mecanismo único."
+    },
+    {
+      "id": "edge_fluff_5s_a_ley_hick",
+      "sourceConceptId": "c_eliminacion_fluff_5_segundos",
+      "targetConceptId": "c_ley_de_hick",
+      "relation": "fundamento_psicologico",
+      "description": "Los eslóganes abstractos y el exceso de texto promocional multiplican las interpretaciones posibles, elevando la carga decisional antes de que el usuario siquiera identifique el botón principal.",
+      "operationalApplication": "Sustituye encabezados genéricos por una fórmula directa de beneficio + audiencia en máximo 10–12 palabras, dejando solo un CTA primario claro y detallando condiciones técnicas críticas en el bloque de oferta o FAQ."
+    },
+    {
+      "id": "edge_intersticiales_a_revelacion",
+      "sourceConceptId": "c_bloqueo_intersticiales_progresion",
+      "targetConceptId": "c_revelacion_progresiva",
+      "relation": "amplificacion",
+      "description": "Combinar la ausencia de pop-ups invasivos con formularios progresivos con indicador de pasos reduce la fricción perceptual y aumenta la tasa de finalización en móvil.",
+      "operationalApplication": "Divide cualquier captura de más de dos datos en un flujo embebido de 2 a 3 etapas con barra de progreso visible ('Paso 1 de 3'), evitando modales sorpresa o contadores falsos."
+    },
+    {
+      "id": "edge_lighthouse_a_anclaje_cta",
+      "sourceConceptId": "c_auditoria_lighthouse_movil",
+      "targetConceptId": "c_anclaje_cta",
+      "relation": "mecanica_operativa",
+      "description": "Un CTA visualmente dominante pierde efectividad si el bundle móvil retrasa su hidratación o rompe su alineación en pantallas de 360px–390px.",
+      "operationalApplication": "Incluye en la auditoría previa a producción (Lighthouse móvil > 85) la verificación en móvil, tablet y escritorio de que el CTA primario sea interactivo en < 2 s y mantenga contraste y área táctil adecuada."
+    },
+    {
+      "id": "edge_cls_a_escala_modular",
+      "sourceConceptId": "c_estabilidad_visual_cls",
+      "targetConceptId": "c_escala_modular",
+      "relation": "mecanica_operativa",
+      "description": "El intercambio tardío de tipografías web con métricas distintas provoca reflujos de línea en titulares grandes y dispara el CLS en el primer pliegue.",
+      "operationalApplication": "Carga las fuentes de la escala modular con next/font (ajuste automático de métricas de respaldo y font-display: swap) para que los H1 y subtítulos no cambien de altura al renderizar."
     }
   ]
 }
