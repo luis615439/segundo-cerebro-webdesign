@@ -1,0 +1,179 @@
+{
+  "version": "1.0.0",
+  "updatedAt": "2026-12-08",
+  "domains": [
+    {
+      "id": "arquitectura_informacion",
+      "name": "Arquitectura de Información",
+      "description": "Organización estructural, modelos mentales y jerarquía del flujo de navegación."
+    },
+    {
+      "id": "diseno_visual_ui",
+      "name": "Diseño Visual & UI",
+      "description": "Composición, escalas tipográficas modulares, microespaciado y contraste semántico."
+    },
+    {
+      "id": "ingenieria_frontend",
+      "name": "Ingeniería Frontend",
+      "description": "Rendimiento, Core Web Vitals, accesibilidad técnica y arquitectura de componentes."
+    },
+    {
+      "id": "microinteracciones",
+      "name": "Microinteracciones & Motion",
+      "description": "Dinámica de transiciones, retroalimentación háptica/visual y reducción de latencia percibida."
+    },
+    {
+      "id": "cro_conversion",
+      "name": "CRO & Conversión",
+      "description": "Optimización del flujo transaccional, eliminación de fricción y captura de intención."
+    }
+  ],
+  "concepts": [
+    {
+      "id": "c_escala_modular",
+      "name": "Escala Tipográfica Modular (Major Third / 1.25)",
+      "domain": "diseno_visual_ui",
+      "summary": "Sistema de proporciones matemáticas fijas que regula el salto armónico entre títulos, cuerpo de texto y notas auxiliares.",
+      "coreMechanism": "El contraste predecible de tamaño y altura de línea guía el escaneo visual rápido sin forzar la lectura secuencial de todo el DOM.",
+      "tags": ["tipografia", "ui", "composicion", "jerarquia"]
+    },
+    {
+      "id": "c_espaciado_relativo",
+      "name": "Microespaciado Proporcional y Regla del 4/8pt",
+      "domain": "diseno_visual_ui",
+      "summary": "Retícula matemática estricta basada en múltiplos de 4px u 8px para márgenes, paddings y distancias entre elementos.",
+      "coreMechanism": "Aplica el principio de proximidad de Gestalt: elementos visualmente cercanos se interpretan como funcionalmente agrupados.",
+      "tags": ["grid", "layout", "gestalt", "espaciado"]
+    },
+    {
+      "id": "c_ley_de_hick",
+      "name": "Ley de Hick-Hyman (Carga Decisional en Interfaces)",
+      "domain": "arquitectura_informacion",
+      "summary": "El tiempo y esfuerzo cognitivo requeridos para tomar una decisión aumentan logarítmicamente con el número y complejidad de opciones.",
+      "coreMechanism": "Demasiadas opciones simultáneas saturan la memoria de trabajo y disparan la parálisis por análisis, elevando la tasa de rebote.",
+      "tags": ["cognicion", "ia", "decision", "friccion"]
+    },
+    {
+      "id": "c_revelacion_progresiva",
+      "name": "Revelación Progresiva de Complejidad",
+      "domain": "arquitectura_informacion",
+      "summary": "Técnica de interacción que posterga la visualización de opciones avanzadas o datos densos hasta que el usuario los necesita explícitamente.",
+      "coreMechanism": "Reduce la sobrecarga perceptual en el primer contacto manteniendo una interfaz despejada para el 80% de los casos de uso comunes.",
+      "tags": ["ia", "interaccion", "flujos", "claridad"]
+    },
+    {
+      "id": "c_core_web_vitals",
+      "name": "Optimización de Core Web Vitals (LCP & INP)",
+      "domain": "ingenieria_frontend",
+      "summary": "Métricas clave de rendimiento que miden la velocidad del elemento visible principal (LCP) y la capacidad de respuesta a la interacción (INP).",
+      "coreMechanism": "La latencia técnica rompe el estado de flujo. Retrasos superiores a 200ms en interacción generan desconfianza inmediata en el usuario.",
+      "tags": ["rendimiento", "nextjs", "frontend", "velocidad"]
+    },
+    {
+      "id": "c_accesibilidad_wcag",
+      "name": "Contraste Perceptual y Accesibilidad Semántica (WCAG AA)",
+      "domain": "ingenieria_frontend",
+      "summary": "Cumplimiento de estándares de contraste lumínico (mínimo 4.5:1 para texto normal) y atributos ARIA / foco visual navegable.",
+      "coreMechanism": "Garantiza legibilidad en condiciones adversas de iluminación y compatibilidad con tecnologías de asistencia mediante DOM estructurado.",
+      "tags": ["accesibilidad", "a11y", "contraste", "semantica"]
+    },
+    {
+      "id": "c_estados_optimistas",
+      "name": "Estados Optimistas en Interfaces Asíncronas",
+      "domain": "microinteracciones",
+      "summary": "Actualización inmediata de la interfaz simulando éxito en la acción antes de que el servidor devuelva la respuesta definitiva.",
+      "coreMechanism": "Neutraliza la fricción temporal percibida mediante retroalimentación táctil instantánea, evitando bloqueos en la navegación.",
+      "tags": ["motion", "react", "ux", "latencia"]
+    },
+    {
+      "id": "c_curvas_bezier",
+      "name": "Física Natural y Curvas Bézier (Easing Functions)",
+      "domain": "microinteracciones",
+      "summary": "Curvas de aceleración y desaceleración que imitan el comportamiento de masa y gravedad en el mundo físico.",
+      "coreMechanism": "El ojo rechaza transiciones mecánicas lineales. Una desaceleración progresiva (cubic-bezier) indica visualmente el punto de parada sin fatiga.",
+      "tags": ["motion", "animacion", "transiciones", "css"]
+    },
+    {
+      "id": "c_anclaje_cta",
+      "name": "Anclaje de Call to Action y Reducción de Fricción",
+      "domain": "cro_conversion",
+      "summary": "Diseño del elemento transaccional primario con dominancia cromática, texto orientado a valor y ausencia de distracciones periféricas.",
+      "coreMechanism": "La saliencia perceptual orienta el escaneo involuntario directamente hacia el siguiente paso lógico sin requerir deliberación.",
+      "tags": ["cro", "conversion", "cta", "botones"]
+    },
+    {
+      "id": "c_prueba_social_contextual",
+      "name": "Prueba Social Integrada y Validación en el Flujo",
+      "domain": "cro_conversion",
+      "summary": "Inserción de testimonios específicos, métricas cuantitativas o sellos de certificación inmediatamente adyacentes al punto de fricción.",
+      "coreMechanism": "Desactiva la duda sobre el riesgo financiero o de tiempo en el instante exacto en que la interfaz solicita un compromiso del usuario.",
+      "tags": ["cro", "sesgos", "confianza", "conversion"]
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge_escala_a_anclaje",
+      "source": "c_escala_modular",
+      "target": "c_anclaje_cta",
+      "relation": "fundamento_psicologico",
+      "mechanism": "Una proporción tipográfica estricta crea un gradiente de peso que desemboca naturalmente en el componente de conversión, evitando la dispersión atencional.",
+      "operational_application": "Configura un H1 en escala 1.25 con tracking negativo (-0.02em), mantén el subtítulo al 60% de ese tamaño y ubica el botón primario respetando un espacio de 24px, garantizando que el CTA sea el tercer foco visual predecible."
+    },
+    {
+      "id": "edge_hick_a_anclaje",
+      "source": "c_ley_de_hick",
+      "target": "c_anclaje_cta",
+      "relation": "mecanica_operativa",
+      "mechanism": "Limitar el viewport a una única acción principal previene la indecisión provocada por la competencia visual entre enlaces secundarios.",
+      "operational_application": "En la primera pantalla (above the fold), elimina botones secundarios de contorno similar; si requieres un enlace alternativo, dale estilo de texto plano sin fondo para que no compita en luminancia con el botón principal."
+    },
+    {
+      "id": "edge_espaciado_a_prueba_social",
+      "source": "c_espaciado_relativo",
+      "target": "c_prueba_social_contextual",
+      "relation": "mecanica_operativa",
+      "mechanism": "El agrupamiento espacial estricto hace que el usuario asocie la prueba social directamente con la acción que está a punto de realizar, transfiriendo confianza sin interrumpir la lectura.",
+      "operational_application": "Coloca las insignias de validación o la métrica de éxito a una distancia vertical no mayor a 12px por debajo del botón de acción (usando un gap de 8px o 12px), asegurando que ambas partes se perciban como un solo bloque funcional."
+    },
+    {
+      "id": "edge_revelacion_a_hick",
+      "source": "c_revelacion_progresiva",
+      "target": "c_ley_de_hick",
+      "relation": "amplificacion",
+      "mechanism": "Segmentar procesos extensos en pasos condicionales divide una decisión compleja en micro-acuerdos cognitivamente triviales.",
+      "operational_application": "En formularios de captación o cotización, sustituye la vista única de 10 campos por un wizard de 3 pasos: el primer paso solicita únicamente el dato menos intrusivo para generar impulso de consistencia."
+    },
+    {
+      "id": "edge_cwv_a_anclaje",
+      "source": "c_core_web_vitals",
+      "target": "c_anclaje_cta",
+      "relation": "advertencia_etica",
+      "mechanism": "Si el botón principal sufre cambios de posición por renderizado tardío (alto CLS) o no responde de inmediato al toque (mal INP), el usuario percibe la interfaz como defectuosa o engañosa.",
+      "operational_application": "Reserva el espacio del contenedor del CTA con dimensiones fijas mínimas para evitar saltos de layout durante la hidratación de scripts y asegura que el handler de clic no bloquee el hilo principal de JavaScript."
+    },
+    {
+      "id": "edge_estados_optimistas_a_anclaje",
+      "source": "c_estados_optimistas",
+      "target": "c_anclaje_cta",
+      "relation": "mecanica_operativa",
+      "mechanism": "La respuesta visual inmediata al clic desactiva la urgencia de pulsar repetidamente y transmite una sensación de solidez operativa superior.",
+      "operational_application": "Al presionar el botón de envío, deshabilita el elemento y muestra inmediatamente un estado de carga sutil ('Procesando...') en lugar de congelar la pantalla a la espera de la API de backend."
+    },
+    {
+      "id": "edge_bezier_a_revelacion",
+      "source": "c_curvas_bezier",
+      "target": "c_revelacion_progresiva",
+      "relation": "amplificacion",
+      "mechanism": "Una transición con desaceleración natural ayuda al sistema visual a seguir la aparición de nuevo contenido sin perder la orientación espacial en la pantalla.",
+      "operational_application": "Al desplegar acordeones o menús secundarios, usa una curva de entrada tipo 'cubic-bezier(0.16, 1, 0.3, 1)' con duración de 250ms a 300ms, evitando saltos bruscos de scroll."
+    },
+    {
+      "id": "edge_wcag_a_anclaje",
+      "source": "c_accesibilidad_wcag",
+      "target": "c_anclaje_cta",
+      "relation": "advertencia_etica",
+      "mechanism": "Subordinar la legibilidad a una estética minimalista de bajo contraste o texto excesivamente fino degrada la conversión en dispositivos móviles bajo luz solar directa.",
+      "operational_application": "Verifica que el color de texto del botón contra su fondo supere una relación de contraste mínima de 4.5:1 y define un anillo de foco visible y nítido ('focus-visible:ring-2') para usuarios que navegan por teclado."
+    }
+  ]
+}

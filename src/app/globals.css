@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+html {
+  color-scheme: dark;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+body {
+  background: #0b0d12;
+  color: #f3f4f6;
+}
+
+/* Ficha impresa (Imprimir Ficha / PDF): fondo blanco, texto oscuro y tarjetas sin cortes de página. */
+@page {
+  margin: 14mm;
+}
+
+@media print {
+  html,
+  body {
+    color-scheme: light;
+    background: #ffffff !important;
+  }
+
+  * {
+    color: #111827 !important;
+    background: transparent !important;
+    border-color: #e5e7eb !important;
+    box-shadow: none !important;
+  }
+
+  /* La ficha solo conserva el título del cruce y las tarjetas: fuera controles, botones y selectores. */
+  .no-print,
+  .matrix-controls,
+  button,
+  select {
+    display: none !important;
+  }
+
+  .print-card {
+    border: 1px solid #e5e7eb !important;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .print-highlight {
+    background: #f3f4f6 !important;
+    border: 1px solid #e5e7eb !important;
+  }
+}
