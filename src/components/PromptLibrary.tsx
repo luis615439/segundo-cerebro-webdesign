@@ -33,7 +33,7 @@ const FIELDS: readonly FieldDef[] = [
     question: "3. ¿Qué quieres lograr?",
     techLabel: "Objetivo Principal",
     placeholder: "Ej. Que más visitantes agenden una cita desde el móvil",
-    help: "La acción o resultado que más importa. Se usa en los tres prompts.",
+    help: "La acción o resultado que más importa. Se usa en los cinco prompts.",
   },
 ];
 

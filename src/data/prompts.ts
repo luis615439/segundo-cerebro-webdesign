@@ -160,4 +160,73 @@ Secciones numeradas igual que arriba. El código en bloques.
 RESTRICCIONES
 No inventes mediciones: di cómo medirlas. Ninguna animación puede ser necesaria para entender la interfaz. En español.`,
   },
+  {
+    id: "landing-7-bloques-cro",
+    title: "Landing page en 7 bloques + CRO sin fricción",
+    goal: "Arquitectura persuasiva secuencial de 7 bloques con copy sin marketing fluff, message match por embudo y formulario multipaso de alta confianza.",
+    basedOn: [
+      "c_estructura_7_bloques_atf",
+      "c_eliminacion_fluff_5_segundos",
+      "c_personalizacion_dinamica_embudo",
+      "c_arquitectura_confianza_formularios"
+    ],
+    build: (v) => `ROL: Eres un arquitecto de conversión (CRO) y copywriter técnico senior. Este prompt es autónomo: no necesitas más contexto que el siguiente.
+
+CONTEXTO DEL PROYECTO
+- Proyecto / Oferta: ${v.proyecto}
+- Stack técnico: ${v.stack}
+- Objetivo de conversión: ${v.objetivo}
+
+TAREA
+Diseña la estructura completa y el copy funcional de una landing page de alta conversión aplicando estrictamente estas reglas:
+1. PRUEBA DE LOS 5 SEGUNDOS Y MESSAGE MATCH: redacta 2 variantes de titular H1 (máximo 12 palabras) orientadas a beneficio concreto sin eslóganes abstractos ni marketing fluff: Variante A para tráfico frío/investigación y Variante B para tráfico caliente/decisión.
+2. SECUENCIA DE 7 BLOQUES: estructura la página en orden estricto:
+   - Bloque 1 (Above the Fold): H1, subtítulo aclaratorio, micro-prueba social junto al CTA y un único CTA primario con micro-copy de acción explícita.
+   - Bloque 2 (Problematización): dolor operativo concreto del cliente sin exageraciones.
+   - Bloque 3 (Mecanismo Único): cómo funciona la solución en 3 pasos claros.
+   - Bloque 4 (Prueba Social Contextual): casos o métricas verificables ligadas al mecanismo (nunca relegadas solo al pie).
+   - Bloque 5 (Oferta y Reducción de Riesgo): entregables, garantía o política clara y sellos de confianza.
+   - Bloque 6 (FAQ de Objeciones): 4 preguntas reales que frenan el cierre.
+   - Bloque 7 (Cierre y Cualificación): formulario o enlace al asistente IA.
+3. FORMULARIO DE BAJA FRICCIÓN: diseña el flujo de captura recortado a máximo 4 campos esenciales divididos en 2 pasos con indicador de progreso real (Paso 1 de 2 = 50%), sin pop-ups intrusivos en móvil.
+4. IMPLEMENTACIÓN EN ${v.stack}: entrega la estructura de componentes semánticos lista para integrar.
+
+FORMATO DE SALIDA
+Secciones numeradas del 1 al 4, con copy listo para producción y bloques de código limpios.
+
+RESTRICCIONES
+No inventes métricas, certificaciones ni testimonios falsos. Contraste mínimo 4.5:1, enfoque mobile-first y sin intersticiales bloqueantes. En español.`,
+  },
+  {
+    id: "asistente-ia-guardrails-handoff",
+    title: "Asistente IA de cualificación con guardrails y handoff",
+    goal: "System prompt determinista (3 variables, cero alucinación de precios, ficha de 4 campos a WhatsApp/CRM) + integración UI con INP < 200 ms.",
+    basedOn: [
+      "c_filtro_ia_guardrails_handoff",
+      "c_presupuesto_inp",
+      "c_anclaje_cta"
+    ],
+    build: (v) => `ROL: Eres un ingeniero de sistemas conversacionales y frontend performance architect. Este prompt es autónomo: no necesitas más contexto que el siguiente.
+
+CONTEXTO DEL PROYECTO
+- Proyecto / Negocio: ${v.proyecto}
+- Stack técnico: ${v.stack}
+- Objetivo de cualificación: ${v.objetivo}
+
+TAREA
+Construye tanto la lógica conversacional con guardrails como la especificación de integración en interfaz:
+1. SYSTEM PROMPT CON GUARDRAILS ESTRICTOS: redacta las instrucciones exactas del asistente para operar en la ventana crítica de respuesta (< 5 minutos) bajo estas reglas:
+   - Declarar de forma transparente que es un asistente virtual al iniciar.
+   - Capturar exactamente 3 variables en máximo 3–4 turnos breves: (1) identidad/nombre, (2) necesidad puntual, (3) urgencia o rango de presupuesto.
+   - Prohibición absoluta de inventar precios, prometer resultados no garantizados o dar diagnósticos/asesoría compleja.
+   - Ante dudas complejas o fuera de alcance, activar escalamiento inmediato a un asesor humano.
+2. ESQUEMA DE HANDOFF ESTRUCTURADO (4 CAMPOS): define el payload JSON y la plantilla de resumen de 4 campos (Nombre, Necesidad, Urgencia/Presupuesto, Canal/Siguiente paso) listo para enviar a WhatsApp o CRM.
+3. INTEGRACIÓN UI DE BAJA LATENCIA (${v.stack}): escribe el componente wrapper/trigger del widget manteniendo el panel colapsado en los primeros 6 bloques (sin auto-apertura invasiva), con carga diferida (lazy/dynamic import) y animación exclusiva con transform/opacity en CSS para garantizar INP < 200 ms.
+
+FORMATO DE SALIDA
+1) System Prompt listo para copiar, 2) Esquema JSON y plantilla de handoff, 3) Código del componente UI en ${v.stack}.
+
+RESTRICCIONES
+No simules respuestas exitosas del webhook antes de confirmar el envío real. Sin librerías pesadas de animación. En español.`,
+  },
 ];

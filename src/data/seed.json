@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "lastUpdated": "2026-12-09",
   "nodes": [
     {
@@ -9,7 +9,12 @@
       "summary": "Sistema de proporciones matemáticas fijas que regula el salto armónico entre títulos, cuerpo de texto y notas auxiliares.",
       "coreMechanism": "El contraste predecible de tamaño y altura de línea guía el escaneo visual rápido sin forzar la lectura secuencial de todo el DOM.",
       "sources": [],
-      "tags": ["tipografia", "ui", "composicion", "jerarquia"]
+      "tags": [
+        "tipografia",
+        "ui",
+        "composicion",
+        "jerarquia"
+      ]
     },
     {
       "id": "c_espaciado_relativo",
@@ -18,7 +23,12 @@
       "summary": "Retícula matemática estricta basada en múltiplos de 4px u 8px para márgenes, paddings y distancias entre elementos.",
       "coreMechanism": "Aplica el principio de proximidad de Gestalt: elementos visualmente cercanos se interpretan como funcionalmente agrupados.",
       "sources": [],
-      "tags": ["grid", "layout", "gestalt", "espaciado"]
+      "tags": [
+        "grid",
+        "layout",
+        "gestalt",
+        "espaciado"
+      ]
     },
     {
       "id": "c_ley_de_hick",
@@ -27,7 +37,12 @@
       "summary": "El tiempo y esfuerzo cognitivo requeridos para tomar una decisión aumentan logarítmicamente con el número y complejidad de opciones.",
       "coreMechanism": "Demasiadas opciones simultáneas saturan la memoria de trabajo y disparan la parálisis por análisis, elevando la tasa de rebote.",
       "sources": [],
-      "tags": ["cognicion", "ia", "decision", "friccion"]
+      "tags": [
+        "cognicion",
+        "ia",
+        "decision",
+        "friccion"
+      ]
     },
     {
       "id": "c_revelacion_progresiva",
@@ -36,7 +51,12 @@
       "summary": "Técnica de interacción que posterga la visualización de opciones avanzadas o datos densos hasta que el usuario los necesita explícitamente.",
       "coreMechanism": "Reduce la sobrecarga perceptual en el primer contacto manteniendo una interfaz despejada para el 80% de los casos de uso comunes.",
       "sources": [],
-      "tags": ["ia", "interaccion", "flujos", "claridad"]
+      "tags": [
+        "ia",
+        "interaccion",
+        "flujos",
+        "claridad"
+      ]
     },
     {
       "id": "c_core_web_vitals",
@@ -45,7 +65,12 @@
       "summary": "Métricas clave de rendimiento que miden la velocidad del elemento visible principal (LCP) y la capacidad de respuesta a la interacción (INP).",
       "coreMechanism": "La latencia técnica rompe el estado de flujo. Retrasos superiores a 200ms en interacción generan desconfianza inmediata en el usuario.",
       "sources": [],
-      "tags": ["rendimiento", "nextjs", "frontend", "velocidad"]
+      "tags": [
+        "rendimiento",
+        "nextjs",
+        "frontend",
+        "velocidad"
+      ]
     },
     {
       "id": "c_accesibilidad_wcag",
@@ -54,7 +79,12 @@
       "summary": "Cumplimiento de estándares de contraste lumínico (mínimo 4.5:1 para texto normal) y atributos ARIA / foco visual navegable.",
       "coreMechanism": "Garantiza legibilidad en condiciones adversas de iluminación y compatibilidad con tecnologías de asistencia mediante DOM estructurado.",
       "sources": [],
-      "tags": ["accesibilidad", "a11y", "contraste", "semantica"]
+      "tags": [
+        "accesibilidad",
+        "a11y",
+        "contraste",
+        "semantica"
+      ]
     },
     {
       "id": "c_estados_optimistas",
@@ -63,7 +93,12 @@
       "summary": "Actualización inmediata de la interfaz simulando éxito en la acción antes de que el servidor devuelva la respuesta definitiva.",
       "coreMechanism": "Neutraliza la fricción temporal percibida mediante retroalimentación táctil instantánea, evitando bloqueos en la navegación.",
       "sources": [],
-      "tags": ["motion", "react", "ux", "latencia"]
+      "tags": [
+        "motion",
+        "react",
+        "ux",
+        "latencia"
+      ]
     },
     {
       "id": "c_curvas_bezier",
@@ -72,7 +107,12 @@
       "summary": "Curvas de aceleración y desaceleración que imitan el comportamiento de masa y gravedad en el mundo físico.",
       "coreMechanism": "El ojo rechaza transiciones mecánicas lineales. Una desaceleración progresiva (cubic-bezier) indica visualmente el punto de parada sin fatiga.",
       "sources": [],
-      "tags": ["motion", "animacion", "transiciones", "css"]
+      "tags": [
+        "motion",
+        "animacion",
+        "transiciones",
+        "css"
+      ]
     },
     {
       "id": "c_anclaje_cta",
@@ -81,7 +121,12 @@
       "summary": "Diseño del elemento transaccional primario con dominancia cromática, texto orientado a valor y ausencia de distracciones periféricas.",
       "coreMechanism": "La saliencia perceptual orienta el escaneo involuntario directamente hacia el siguiente paso lógico sin requerir deliberación.",
       "sources": [],
-      "tags": ["cro", "conversion", "cta", "botones"]
+      "tags": [
+        "cro",
+        "conversion",
+        "cta",
+        "botones"
+      ]
     },
     {
       "id": "c_prueba_social_contextual",
@@ -90,7 +135,12 @@
       "summary": "Inserción de testimonios específicos, métricas cuantitativas o sellos de certificación inmediatamente adyacentes al punto de fricción.",
       "coreMechanism": "Desactiva la duda sobre el riesgo financiero o de tiempo en el instante exacto en que la interfaz solicita un compromiso del usuario.",
       "sources": [],
-      "tags": ["cro", "sesgos", "confianza", "conversion"]
+      "tags": [
+        "cro",
+        "sesgos",
+        "confianza",
+        "conversion"
+      ]
     },
     {
       "id": "c_presupuesto_inp",
@@ -106,7 +156,13 @@
           "relevanceScore": 5
         }
       ],
-      "tags": ["motion", "inp", "web_vitals", "latencia", "css"]
+      "tags": [
+        "motion",
+        "inp",
+        "web_vitals",
+        "latencia",
+        "css"
+      ]
     },
     {
       "id": "c_exclusion_3d_pymes",
@@ -122,7 +178,13 @@
           "relevanceScore": 5
         }
       ],
-      "tags": ["motion", "rendimiento", "nextjs", "tailwind", "movil"]
+      "tags": [
+        "motion",
+        "rendimiento",
+        "nextjs",
+        "tailwind",
+        "movil"
+      ]
     },
     {
       "id": "c_umbral_lcp_trafico_pagado",
@@ -138,7 +200,13 @@
           "relevanceScore": 5
         }
       ],
-      "tags": ["frontend", "lcp", "web_vitals", "rendimiento", "hero"]
+      "tags": [
+        "frontend",
+        "lcp",
+        "web_vitals",
+        "rendimiento",
+        "hero"
+      ]
     },
     {
       "id": "c_auditoria_lighthouse_movil",
@@ -154,7 +222,13 @@
           "relevanceScore": 5
         }
       ],
-      "tags": ["frontend", "lighthouse", "qa", "responsive", "movil"]
+      "tags": [
+        "frontend",
+        "lighthouse",
+        "qa",
+        "responsive",
+        "movil"
+      ]
     },
     {
       "id": "c_compresion_cdn_mobile_first",
@@ -170,7 +244,13 @@
           "relevanceScore": 5
         }
       ],
-      "tags": ["frontend", "cdn", "imagenes", "mobile_first", "velocidad"]
+      "tags": [
+        "frontend",
+        "cdn",
+        "imagenes",
+        "mobile_first",
+        "velocidad"
+      ]
     },
     {
       "id": "c_estabilidad_visual_cls",
@@ -186,7 +266,13 @@
           "relevanceScore": 5
         }
       ],
-      "tags": ["ui", "cls", "layout", "web_vitals", "estabilidad"]
+      "tags": [
+        "ui",
+        "cls",
+        "layout",
+        "web_vitals",
+        "estabilidad"
+      ]
     },
     {
       "id": "c_bloqueo_intersticiales_progresion",
@@ -202,7 +288,13 @@
           "relevanceScore": 5
         }
       ],
-      "tags": ["ui", "movil", "formularios", "progreso", "ux"]
+      "tags": [
+        "ui",
+        "movil",
+        "formularios",
+        "progreso",
+        "ux"
+      ]
     },
     {
       "id": "c_estructura_7_bloques_atf",
@@ -218,7 +310,13 @@
           "relevanceScore": 5
         }
       ],
-      "tags": ["ia", "arquitectura", "hero", "landing", "conversion"]
+      "tags": [
+        "ia",
+        "arquitectura",
+        "hero",
+        "landing",
+        "conversion"
+      ]
     },
     {
       "id": "c_eliminacion_fluff_5_segundos",
@@ -234,7 +332,79 @@
           "relevanceScore": 5
         }
       ],
-      "tags": ["ia", "copywriting", "claridad", "prueba_5s", "cognicion"]
+      "tags": [
+        "ia",
+        "copywriting",
+        "claridad",
+        "prueba_5s",
+        "cognicion"
+      ]
+    },
+    {
+      "id": "c_personalizacion_dinamica_embudo",
+      "name": "Personalización Dinámica por Fuente de Tráfico y Etapa del Embudo",
+      "domain": "arquitectura_informacion",
+      "summary": "Adaptación del mensaje principal y los entregables según el canal de origen y la fase de compra (atendiendo a ~86% de compradores B2B), alineando el titular con el anuncio y diferenciando recursos técnicos en investigación frente a ofertas en decisión.",
+      "coreMechanism": "Continuidad semántica (message match) entre estímulo y primer pliegue con segmentación por intención. Límite ético: no alterar precios base de forma opaca según el canal.",
+      "sources": [
+        {
+          "title": "01_Vision_Sitios_Premium_y_Asistentes_IA_Ajustada",
+          "author": "Visión Sitios Premium y Asistentes IA",
+          "notebookOrigin": "DIRECCION_SITIOS_PREMIUM",
+          "relevanceScore": 5
+        }
+      ],
+      "tags": [
+        "ia",
+        "embudo",
+        "personalizacion",
+        "message_match",
+        "b2b"
+      ]
+    },
+    {
+      "id": "c_arquitectura_confianza_formularios",
+      "name": "Arquitectura de Confianza y Formularios Multipaso de Baja Fricción",
+      "domain": "cro_conversion",
+      "summary": "Recorte de campos iniciales (de ~8 a 4: correo, empresa y puesto), descomposición en pasos, acceso en 1 clic (Google/LinkedIn) y señales verificables de seguridad SSL, métodos de pago y política de devoluciones.",
+      "coreMechanism": "Disminución de carga de esfuerzo y mitigación del riesgo transaccional en el cierre. Límite ético: no pedir datos sensibles en el paso 1 ni mostrar sellos inexistentes.",
+      "sources": [
+        {
+          "title": "Ecommerce y CRO - BTODigital",
+          "author": "BTODigital",
+          "notebookOrigin": "DIRECCION_SITIOS_PREMIUM",
+          "relevanceScore": 5
+        }
+      ],
+      "tags": [
+        "cro",
+        "formularios",
+        "confianza",
+        "friccion",
+        "checkout"
+      ]
+    },
+    {
+      "id": "c_filtro_ia_guardrails_handoff",
+      "name": "Filtro Conversacional IA con Guardrails y Handoff Estructurado",
+      "domain": "cro_conversion",
+      "summary": "Asistente acotado a cualificar prospectos en la ventana crítica (< 5 min), capturando 3 variables (identidad, necesidad y urgencia/presupuesto) sin inventar precios y emitiendo una ficha de 4 campos hacia WhatsApp o CRM.",
+      "coreMechanism": "Captura conversacional de baja latencia con extracción determinista y escalamiento humano. Límite ético: declarar su naturaleza automatizada, prohibir cotizaciones alucinadas y derivar dudas complejas.",
+      "sources": [
+        {
+          "title": "01_Vision_Sitios_Premium_y_Asistentes_IA_Ajustada",
+          "author": "Visión Sitios Premium y Asistentes IA",
+          "notebookOrigin": "DIRECCION_SITIOS_PREMIUM",
+          "relevanceScore": 5
+        }
+      ],
+      "tags": [
+        "cro",
+        "ia_conversacional",
+        "guardrails",
+        "whatsapp",
+        "crm"
+      ]
     }
   ],
   "edges": [
@@ -397,6 +567,62 @@
       "relation": "mecanica_operativa",
       "description": "El intercambio tardío de tipografías web con métricas distintas provoca reflujos de línea en titulares grandes y dispara el CLS en el primer pliegue.",
       "operationalApplication": "Carga las fuentes de la escala modular con next/font (ajuste automático de métricas de respaldo y font-display: swap) para que los H1 y subtítulos no cambien de altura al renderizar."
+    },
+    {
+      "id": "edge_personalizacion_a_5_segundos",
+      "sourceConceptId": "c_personalizacion_dinamica_embudo",
+      "targetConceptId": "c_eliminacion_fluff_5_segundos",
+      "relation": "amplificacion",
+      "description": "Cuando el titular del primer pliegue repite la promesa y terminología del anuncio de origen, el usuario confirma relevancia al instante sin esfuerzo interpretativo.",
+      "operationalApplication": "Configura variantes de H1 mediante parámetros UTM o rutas dedicadas para reflejar la intención exacta de campaña (investigación vs. cotización) y validar la Prueba de los 5 Segundos."
+    },
+    {
+      "id": "edge_confianza_formularios_a_revelacion",
+      "sourceConceptId": "c_arquitectura_confianza_formularios",
+      "targetConceptId": "c_revelacion_progresiva",
+      "relation": "mecanica_operativa",
+      "description": "Dividir un formulario largo en etapas breves con indicador de avance reduce la resistencia inicial y aprovecha el compromiso progresivo.",
+      "operationalApplication": "Limita el primer paso a máximo 2–3 campos de baja fricción (correo y empresa) o acceso en 1 clic, dejando los detalles operativos para el paso 2 con barra de progreso visible."
+    },
+    {
+      "id": "edge_confianza_formularios_a_prueba_social",
+      "sourceConceptId": "c_arquitectura_confianza_formularios",
+      "targetConceptId": "c_prueba_social_contextual",
+      "relation": "amplificacion",
+      "description": "Combinar sellos SSL, políticas de devolución y testimonios verificables junto al botón de envío neutraliza la ansiedad de último segundo.",
+      "operationalApplication": "Ubica distintivos de garantía, métodos de pago y un micro-testimonio específico a menos de 16px del botón de envío o checkout."
+    },
+    {
+      "id": "edge_confianza_formularios_a_intersticiales",
+      "sourceConceptId": "c_arquitectura_confianza_formularios",
+      "targetConceptId": "c_bloqueo_intersticiales_progresion",
+      "relation": "advertencia_etica",
+      "description": "Mostrar indicadores reales de avance acelera el cierre, pero usar barras manipuladas (que arrancan en 80% falso) o pop-ups agresivos erosiona la credibilidad.",
+      "operationalApplication": "Calcula el porcentaje de progreso estrictamente sobre los pasos reales (ej. Paso 1 de 2 = 50%) y evita modales bloqueantes en móvil."
+    },
+    {
+      "id": "edge_filtro_ia_a_7_bloques",
+      "sourceConceptId": "c_filtro_ia_guardrails_handoff",
+      "targetConceptId": "c_estructura_7_bloques_atf",
+      "relation": "mecanica_operativa",
+      "description": "Ubicar el asistente de cualificación como Bloque 7 y acceso secundario tras propuesta, mecanismo, prueba social y FAQ evita interrumpir sin contexto.",
+      "operationalApplication": "Mantén el widget colapsado en los primeros 6 bloques sin auto-apertura invasiva y actívalo en el Bloque 7 o al pulsar el CTA de consulta rápida."
+    },
+    {
+      "id": "edge_filtro_ia_a_inp",
+      "sourceConceptId": "c_filtro_ia_guardrails_handoff",
+      "targetConceptId": "c_presupuesto_inp",
+      "relation": "mecanica_operativa",
+      "description": "Un asistente pesado que congela la interfaz al abrirse destruye la ventaja de respuesta inmediata en la ventana crítica de 5 minutos.",
+      "operationalApplication": "Carga el panel del asistente de forma diferida tras el renderizado inicial y anima su apertura solo con transform/opacity para mantener INP < 200 ms."
+    },
+    {
+      "id": "edge_filtro_ia_a_anclaje_cta",
+      "sourceConceptId": "c_filtro_ia_guardrails_handoff",
+      "targetConceptId": "c_anclaje_cta",
+      "relation": "advertencia_etica",
+      "description": "Si el asistente IA inventa precios, promete resultados no garantizados o bloquea el contacto humano, provoca abandono y quejas comerciales.",
+      "operationalApplication": "Restringe el prompt del asistente a capturar 3 datos (nombre, necesidad y urgencia/presupuesto), bloquea cotizaciones libres y emite una ficha de 4 campos hacia WhatsApp o CRM."
     }
   ]
 }
