@@ -1,6 +1,6 @@
 {
-  "version": "1.1.0",
-  "lastUpdated": "2026-12-09",
+  "version": "1.2.0",
+  "lastUpdated": "2026-12-11",
   "nodes": [
     {
       "id": "c_escala_modular",
@@ -405,6 +405,34 @@
         "whatsapp",
         "crm"
       ]
+    },
+    {
+      "id": "c_jsonld_schema_seo",
+      "name": "Datos Estructurados JSON-LD (Schema.org)",
+      "domain": "ingenieria_frontend",
+      "summary": "Inyección de entidades semánticas (LocalBusiness, Course, FAQPage, Service) en script application/ld+json dentro del Server Component para indexación determinista sin penalizar el hilo principal.",
+      "coreMechanism": "Los rastreadores parsean el grafo JSON-LD directamente del HTML prerenderizado en SSR/SSG, vinculando ubicación física, oferta, precios verificables y preguntas frecuentes.",
+      "sources": [],
+      "tags": [
+        "seo-tecnico",
+        "json-ld",
+        "schema",
+        "ssr"
+      ]
+    },
+    {
+      "id": "c_geo_motores_generativos",
+      "name": "GEO (Generative Engine Optimization)",
+      "domain": "arquitectura_informacion",
+      "summary": "Estructuración de respuestas citables, entidades verificables y bloques FAQ con datos duros para que LLMs y buscadores generativos recomienden la marca como fuente primaria.",
+      "coreMechanism": "Los motores generativos priorizan fragmentos con alta densidad factual (métricas, ubicación exacta, alcance y diferenciadores claros) respaldados por marcado semántico limpio.",
+      "sources": [],
+      "tags": [
+        "geo",
+        "seo-ia",
+        "entidades",
+        "faq"
+      ]
     }
   ],
   "edges": [
@@ -623,6 +651,30 @@
       "relation": "advertencia_etica",
       "description": "Si el asistente IA inventa precios, promete resultados no garantizados o bloquea el contacto humano, provoca abandono y quejas comerciales.",
       "operationalApplication": "Restringe el prompt del asistente a capturar 3 datos (nombre, necesidad y urgencia/presupuesto), bloquea cotizaciones libres y emite una ficha de 4 campos hacia WhatsApp o CRM."
+    },
+    {
+      "sourceConceptId": "c_jsonld_schema_seo",
+      "targetConceptId": "c_estructura_7_bloques_atf",
+      "relation": "mecanica_operativa",
+      "description": "El marcado JSON-LD traduce la jerarquía visual de los 7 bloques CRO en un grafo legible por máquinas sin añadir peso visual ni JS al cliente.",
+      "operationalApplication": "Genera el objeto JSON-LD directamente desde las mismas constantes de datos que alimentan el Hero, los entregables y las preguntas frecuentes de la landing.",
+      "id": "e_jsonld_7_bloques"
+    },
+    {
+      "sourceConceptId": "c_geo_motores_generativos",
+      "targetConceptId": "c_prueba_social_contextual",
+      "relation": "amplificacion",
+      "description": "Las métricas reales y credenciales verificables ancladas en la landing sirven simultáneamente como prueba social humana y como evidencia factual citable por LLMs.",
+      "operationalApplication": "Expresa siempre cifras comprobables (años de trayectoria, clientes atendidos, ubicación exacta) en texto HTML plano y en propiedades JSON-LD.",
+      "id": "e_geo_prueba_social"
+    },
+    {
+      "sourceConceptId": "c_jsonld_schema_seo",
+      "targetConceptId": "c_core_web_vitals",
+      "relation": "mecanica_operativa",
+      "description": "Renderizar JSON-LD en el servidor evita scripts de terceros de SEO en el cliente, manteniendo intacto el presupuesto de LCP e INP.",
+      "operationalApplication": "Inserta <script type=\"application/ld+json\" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} /> en un Server Component puro.",
+      "id": "e_jsonld_core_web_vitals"
     }
   ]
 }

@@ -106,13 +106,14 @@ assert.equal(
 );
 const segs = interpolatePromptSegments("Proyecto: [Tipo de Proyecto]", sampleVars);
 assert.ok(segs.some((s) => s.substituted && s.text === "Landing de clínica"), "los segmentos sustituidos deben marcarse para resaltado");
-assert.equal(PROMPTS.length, 5, "deben existir las 3 plantillas de diseño web/UI");
+assert.equal(PROMPTS.length, 6, "deben existir las 3 plantillas de diseño web/UI");
 for (const e of ds.edges) assert.ok(PROMPTS.includes(promptForEdge(e, PROMPTS, byId)), `cruce ${e.id} sin prompt`);
 const hickEdge = ds.edges.find((e) => e.id === "edge_hick_a_anclaje");
 assert.ok(hickEdge && promptForEdge(hickEdge, PROMPTS, byId).id === "pantalla-conversion-sin-friccion", "cruce Hick→CTA → prompt de conversión");
 
 // Directivas obligatorias en cada prompt (autónomos: deben decirlo explícitamente).
 const REQUIRED: Record<string, readonly string[]> = {
+  "fabrica-web-golden-starter": ["ROL:", "INFRAESTRUCTURA BASE", "ENTREGABLES", "RESTRICCIONES"],
   "landing-7-bloques-cro": ["ROL:", "TAREA", "FORMATO DE SALIDA", "RESTRICCIONES"],
   "asistente-ia-guardrails-handoff": ["ROL:", "TAREA", "FORMATO DE SALIDA", "RESTRICCIONES"],
   "sistema-tipografico-espaciado": ["ESCALA TIPOGRÁFICA MODULAR", "1.25", "RETÍCULA DE ESPACIADO 4/8pt", "TOKENS EN CÓDIGO", "CHECKLIST"],

@@ -229,4 +229,11 @@ FORMATO DE SALIDA
 RESTRICCIONES
 No simules respuestas exitosas del webhook antes de confirmar el envío real. Sin librerías pesadas de animación. En español.`,
   },
+  {
+    id: "fabrica-web-golden-starter",
+    title: "Fábrica Web: Clonar Golden Starter + 3 Skills",
+    goal: "Clonar la plantilla base Next.js + Supabase + IA y construir una landing completa gobernada por tus 3 skills globales.",
+    basedOn: ["c_estructura_7_bloques_atf", "c_jsonld_schema_seo", "c_geo_motores_generativos", "c_filtro_ia_guardrails_handoff"],
+    build: (v) => "ROL: Eres un Arquitecto Frontend Senior ejecutando nuestra Fábrica Web estandarizada. Este prompt es autónomo.\n\nINFRAESTRUCTURA BASE\n1. Clona /Volumes/IA_LAB_DAT/templates/nextjs-landing-base en /Volumes/IA_LAB_DAT/proyectos/ (sin .git ni node_modules).\n2. Aplica los 3 skills globales en /Volumes/IA_LAB_DAT/skills/ (skill-ui-cro.md, skill-nextjs-rigor.md, skill-ai-guardrails.md).\n\nPROYECTO: " + v.proyecto + " | STACK: " + v.stack + " | OBJETIVO: " + v.objetivo + "\n\nENTREGABLES\n1. 7 bloques CRO en src/app/page.tsx (es-MX).\n2. JSON-LD (Schema.org) SSR + FAQ GEO (<40 palabras, INP <200ms).\n3. Leads Supabase + WhatsApp (notas_handoff) y qualifier (temp 0.2).\n4. npm run build limpio sin errores TS.\n\nRESTRICCIONES: No inventes precios ni métricas. Sin llaves privadas en cliente. En español."
+  },
 ];
